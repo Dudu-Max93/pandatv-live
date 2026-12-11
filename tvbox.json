@@ -1,0 +1,45 @@
+{
+  "sites": [],
+  "lives": [
+    {
+      "name": "我的精选",
+      "type": 0,
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Dudu-Max93/pandatv-live/main/live.m3u",
+      "playerType": 1,
+      "timeout": 20,
+      "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
+      "logo": ""
+    },
+    {
+      "name": "我的精选-镜像",
+      "type": 0,
+      "url": "https://gcore.jsdelivr.net/gh/Dudu-Max93/pandatv-live@main/live.m3u",
+      "playerType": 1,
+      "timeout": 20,
+      "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
+      "logo": ""
+    },
+    {
+      "name": "备用-更新源",
+      "type": 0,
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/master/live_lite.txt",
+      "playerType": 1,
+      "timeout": 20,
+      "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
+      "logo": ""
+    }
+  ],
+  "flags": [],
+  "parses": [],
+  "rules": [],
+  "ads": [],
+  "doh": [
+    {
+      "name": "阿里",
+      "url": "https://dns.alidns.com/dns-query",
+      "ips": []
+    }
+  ],
+  "wallpaper": "",
+  "spider": ""
+}
