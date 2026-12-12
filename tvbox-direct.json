@@ -1,0 +1,417 @@
+{
+ "sites": [],
+ "lives": [
+  {
+   "name": "CCTV-1综合",
+   "type": 1,
+   "url": "http://183.239.108.37:1698/hls/1/index.m3u8",
+   "playerType": 1,
+   "timeout": 20
+  },
+  {
+   "name": "CCTV-2财经",
+   "type": 1,
+   "url": "http://183.239.108.37:1698/hls/18/index.m3u8",
+   "playerType": 1,
+   "timeout": 20
+  },
+  {
+   "name": "CCTV-3综艺",
+   "type": 1,
+   "url": "http://183.239.108.37:1698/hls/19/index.m3u8",
+   "playerType": 1,
+   "timeout": 20
+  },
+  {
+   "name": "CCTV-4中文国际",
+   "type": 1,
+   "url": "http://183.239.108.37:1698/hls/20/index.m3u8",
+   "playerType": 1,
+   "timeout": 20
+  },
+  {
+   "name": "CCTV-5体育",
+   "type": 1,
+   "url": "http://183.239.108.37:1698/hls/21/index.m3u8",
+   "playerType": 1,
+   "timeout": 20
+  },
+  {
+   "name": "CCTV-5+体育赛事",
+   "type": 1,
+   "url": "http://183.239.108.37:1698/hls/22/index.m3u8",
+   "playerType": 1,
+   "timeout": 20
+  },
+  {
+   "name": "CCTV-6电影",
+   "type": 1,
+   "url": "http://183.239.108.37:1698/hls/23/index.m3u8",
+   "playerType": 1,
+   "timeout": 20
+  },
+  {
+   "name": "CCTV-7国防军事",
+   "type": 1,
+   "url": "http://183.239.108.37:1698/hls/24/index.m3u8",
+   "playerType": 1,
+   "timeout": 20
+  },
+  {
+   "name": "CCTV-8电视剧",
+   "type": 1,
+   "url": "http://183.239.108.37:1698/hls/25/index.m3u8",
+   "playerType": 1,
+   "timeout": 20
+  },
+  {
+   "name": "CCTV-9纪录",
+   "type": 1,
+   "url": "http://183.239.108.37:1698/hls/26/index.m3u8",
+   "playerType": 1,
+   "timeout": 20
+  },
+  {
+   "name": "CCTV-10科教",
+   "type": 1,
+   "url": "http://183.239.108.37:1698/hls/27/index.m3u8",
+   "playerType": 1,
+   "timeout": 20
+  },
+  {
+   "name": "CCTV-11戏曲",
+   "type": 1,
+   "url": "http://183.239.108.37:1698/hls/28/index.m3u8",
+   "playerType": 1,
+   "timeout": 20
+  },
+  {
+   "name": "CCTV-12社会与法",
+   "type": 1,
+   "url": "http://183.239.108.37:1698/hls/29/index.m3u8",
+   "playerType": 1,
+   "timeout": 20
+  },
+  {
+   "name": "CCTV-13新闻",
+   "type": 1,
+   "url": "http://183.239.108.37:1698/hls/30/index.m3u8",
+   "playerType": 1,
+   "timeout": 20
+  },
+  {
+   "name": "CCTV-14少儿",
+   "type": 1,
+   "url": "http://183.239.108.37:1698/hls/31/index.m3u8",
+   "playerType": 1,
+   "timeout": 20
+  },
+  {
+   "name": "CCTV-15音乐",
+   "type": 1,
+   "url": "http://183.239.108.37:1698/hls/32/index.m3u8",
+   "playerType": 1,
+   "timeout": 20
+  },
+  {
+   "name": "CCTV-16奥林匹克",
+   "type": 1,
+   "url": "http://183.239.108.37:1698/hls/33/index.m3u8",
+   "playerType": 1,
+   "timeout": 20
+  },
+  {
+   "name": "CCTV-17农业农村",
+   "type": 1,
+   "url": "http://183.239.108.37:1698/hls/34/index.m3u8",
+   "playerType": 1,
+   "timeout": 20
+  },
+  {
+   "name": "北京卫视",
+   "type": 1,
+   "url": "http://183.239.108.37:1698/hls/38/index.m3u8",
+   "playerType": 1,
+   "timeout": 20
+  },
+  {
+   "name": "天津卫视",
+   "type": 1,
+   "url": "http://183.239.108.37:1698/hls/42/index.m3u8",
+   "playerType": 1,
+   "timeout": 20
+  },
+  {
+   "name": "山东卫视",
+   "type": 1,
+   "url": "http://183.239.108.37:1698/hls/43/index.m3u8",
+   "playerType": 1,
+   "timeout": 20
+  },
+  {
+   "name": "东方卫视",
+   "type": 1,
+   "url": "http://183.239.108.37:1698/hls/44/index.m3u8",
+   "playerType": 1,
+   "timeout": 20
+  },
+  {
+   "name": "湖南卫视",
+   "type": 1,
+   "url": "http://183.239.108.37:1698/hls/35/index.m3u8",
+   "playerType": 1,
+   "timeout": 20
+  },
+  {
+   "name": "浙江卫视",
+   "type": 1,
+   "url": "http://183.239.108.37:1698/hls/36/index.m3u8",
+   "playerType": 1,
+   "timeout": 20
+  },
+  {
+   "name": "江苏卫视",
+   "type": 1,
+   "url": "http://183.239.108.37:1698/hls/37/index.m3u8",
+   "playerType": 1,
+   "timeout": 20
+  },
+  {
+   "name": "深圳卫视",
+   "type": 1,
+   "url": "http://183.239.108.37:1698/hls/39/index.m3u8",
+   "playerType": 1,
+   "timeout": 20
+  },
+  {
+   "name": "湖北卫视",
+   "type": 1,
+   "url": "http://183.239.108.37:1698/hls/41/index.m3u8",
+   "playerType": 1,
+   "timeout": 20
+  },
+  {
+   "name": "四川卫视",
+   "type": 1,
+   "url": "http://183.239.108.37:1698/hls/46/index.m3u8",
+   "playerType": 1,
+   "timeout": 20
+  },
+  {
+   "name": "安徽卫视",
+   "type": 1,
+   "url": "http://183.239.108.37:1698/hls/48/index.m3u8",
+   "playerType": 1,
+   "timeout": 20
+  },
+  {
+   "name": "东南卫视",
+   "type": 1,
+   "url": "http://183.239.108.37:1698/hls/50/index.m3u8",
+   "playerType": 1,
+   "timeout": 20
+  },
+  {
+   "name": "江西卫视",
+   "type": 1,
+   "url": "http://183.239.108.37:1698/hls/51/index.m3u8",
+   "playerType": 1,
+   "timeout": 20
+  },
+  {
+   "name": "河南卫视",
+   "type": 1,
+   "url": "http://183.239.108.37:1698/hls/52/index.m3u8",
+   "playerType": 1,
+   "timeout": 20
+  },
+  {
+   "name": "河北卫视",
+   "type": 1,
+   "url": "http://183.239.108.37:1698/hls/53/index.m3u8",
+   "playerType": 1,
+   "timeout": 20
+  },
+  {
+   "name": "广西卫视",
+   "type": 1,
+   "url": "http://183.239.108.37:1698/hls/54/index.m3u8",
+   "playerType": 1,
+   "timeout": 20
+  },
+  {
+   "name": "吉林卫视",
+   "type": 1,
+   "url": "http://183.239.108.37:1698/hls/55/index.m3u8",
+   "playerType": 1,
+   "timeout": 20
+  },
+  {
+   "name": "云南卫视",
+   "type": 1,
+   "url": "http://183.239.108.37:1698/hls/57/index.m3u8",
+   "playerType": 1,
+   "timeout": 20
+  },
+  {
+   "name": "海南卫视",
+   "type": 1,
+   "url": "http://183.239.108.37:1698/hls/58/index.m3u8",
+   "playerType": 1,
+   "timeout": 20
+  },
+  {
+   "name": "青海卫视",
+   "type": 1,
+   "url": "http://183.239.108.37:1698/hls/81/index.m3u8",
+   "playerType": 1,
+   "timeout": 20
+  },
+  {
+   "name": "陕西卫视",
+   "type": 1,
+   "url": "http://183.239.108.37:1698/hls/82/index.m3u8",
+   "playerType": 1,
+   "timeout": 20
+  },
+  {
+   "name": "山西卫视",
+   "type": 1,
+   "url": "http://183.239.108.37:1698/hls/83/index.m3u8",
+   "playerType": 1,
+   "timeout": 20
+  },
+  {
+   "name": "宁夏卫视",
+   "type": 1,
+   "url": "http://183.239.108.37:1698/hls/84/index.m3u8",
+   "playerType": 1,
+   "timeout": 20
+  },
+  {
+   "name": "厦门卫视",
+   "type": 1,
+   "url": "http://183.239.108.37:1698/hls/85/index.m3u8",
+   "playerType": 1,
+   "timeout": 20
+  },
+  {
+   "name": "广东卫视",
+   "type": 1,
+   "url": "http://183.239.108.37:1698/hls/2/index.m3u8",
+   "playerType": 1,
+   "timeout": 20
+  },
+  {
+   "name": "大湾区卫视",
+   "type": 1,
+   "url": "http://183.239.108.37:1698/hls/15/index.m3u8",
+   "playerType": 1,
+   "timeout": 20
+  },
+  {
+   "name": "广东新闻",
+   "type": 1,
+   "url": "http://183.239.108.37:1698/hls/11/index.m3u8",
+   "playerType": 1,
+   "timeout": 20
+  },
+  {
+   "name": "广东民生",
+   "type": 1,
+   "url": "http://183.239.108.37:1698/hls/10/index.m3u8",
+   "playerType": 1,
+   "timeout": 20
+  },
+  {
+   "name": "广东体育",
+   "type": 1,
+   "url": "http://183.239.108.37:1698/hls/12/index.m3u8",
+   "playerType": 1,
+   "timeout": 20
+  },
+  {
+   "name": "广东科教经济",
+   "type": 1,
+   "url": "http://183.239.108.37:1698/hls/14/index.m3u8",
+   "playerType": 1,
+   "timeout": 20
+  },
+  {
+   "name": "广东影视",
+   "type": 1,
+   "url": "http://183.239.108.37:1698/hls/16/index.m3u8",
+   "playerType": 1,
+   "timeout": 20
+  },
+  {
+   "name": "广东少儿",
+   "type": 1,
+   "url": "http://183.239.108.37:1698/hls/17/index.m3u8",
+   "playerType": 1,
+   "timeout": 20
+  },
+  {
+   "name": "凤凰中文",
+   "type": 1,
+   "url": "http://43.152.224.209/qctv.fengshows.cn/live/0701pcc72.m3u8",
+   "playerType": 1,
+   "timeout": 20
+  },
+  {
+   "name": "凤凰资讯",
+   "type": 1,
+   "url": "http://43.152.224.209/qctv.fengshows.cn/live/0701pin72.m3u8",
+   "playerType": 1,
+   "timeout": 20
+  },
+  {
+   "name": "凤凰香港",
+   "type": 1,
+   "url": "http://43.152.224.209/qctv.fengshows.cn/live/0701phk72.m3u8",
+   "playerType": 1,
+   "timeout": 20
+  },
+  {
+   "name": "翡翠台",
+   "type": 1,
+   "url": "http://183.239.108.37:1698/hls/92/index.m3u8",
+   "playerType": 1,
+   "timeout": 20
+  },
+  {
+   "name": "明珠台",
+   "type": 1,
+   "url": "http://183.239.108.37:1698/hls/93/index.m3u8",
+   "playerType": 1,
+   "timeout": 20
+  },
+  {
+   "name": "汕尾新闻综合",
+   "type": 1,
+   "url": "https://iswtv.swrtv.com/live/xwzhpd.m3u8",
+   "playerType": 1,
+   "timeout": 20
+  },
+  {
+   "name": "汕尾综合",
+   "type": 1,
+   "url": "http://183.239.108.37:1698/hls/65/index.m3u8",
+   "playerType": 1,
+   "timeout": 20
+  }
+ ],
+ "parses": [],
+ "flags": [],
+ "rules": [],
+ "ads": [],
+ "spider": "",
+ "wallpaper": "",
+ "doh": [
+  {
+   "name": "阿里",
+   "url": "https://dns.alidns.com/dns-query",
+   "ips": []
+  }
+ ]
+}
