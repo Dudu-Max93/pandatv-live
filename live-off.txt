@@ -1,0 +1,10 @@
+凤凰,#genre#
+凤凰中文,http://14.152.68.107/qctv.fengshows.cn/live/0701pcc72.flv
+凤凰中文,http://59.42.244.40/qctv.fengshows.cn/live/0701pcc72.flv
+凤凰资讯,http://14.152.68.107/qctv.fengshows.cn/live/0701pin72.flv
+凤凰资讯,http://59.42.244.40/qctv.fengshows.cn/live/0701pin72.flv
+凤凰香港,http://14.152.68.107/qctv.fengshows.cn/live/0701phk72.flv
+凤凰香港,http://59.42.244.40/qctv.fengshows.cn/live/0701phk72.flv
+
+广东,#genre#
+汕尾新闻综合,https://iswtv.swrtv.com/live/xwzhpd.m3u8
