@@ -4,7 +4,17 @@
     {
       "name": "精选直播",
       "type": 0,
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Dudu-Max93/pandatv-live/main/live.m3u",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Dudu-Max93/pandatv-live/main/live.txt",
+      "playerType": 1,
+      "ua": "okhttp/3.8.1",
+      "timeout": 20,
+      "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
+      "logo": ""
+    },
+    {
+      "name": "精选备份",
+      "type": 0,
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Dudu-Max93/pandatv-live/main/live-clean.m3u",
       "playerType": 1,
       "ua": "okhttp/3.8.1",
       "timeout": 20,
