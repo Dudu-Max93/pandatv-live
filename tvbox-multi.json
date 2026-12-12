@@ -1,0 +1,12 @@
+{
+ "urls": [
+  {
+   "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Dudu-Max93/pandatv-live/main/tvbox.json",
+   "name": "📺 精选直播"
+  },
+  {
+   "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Dudu-Max93/pandatv-live/main/tvbox-direct.json",
+   "name": "📺 逐台直连"
+  }
+ ]
+}
