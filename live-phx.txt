@@ -1,0 +1,8 @@
+凤凰,#genre#
+凤凰中文,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476959.m3u8
+凤凰香港,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476960.m3u8
+凤凰资讯,http://14.152.68.107/qctv.fengshows.cn/live/0701pin72.flv
+凤凰资讯,http://59.42.244.40/qctv.fengshows.cn/live/0701pin72.flv
+
+广东,#genre#
+汕尾新闻综合,https://iswtv.swrtv.com/live/xwzhpd.m3u8
